@@ -1,0 +1,2 @@
+import { useEffect,useState } from 'react';import{Link}from'react-router-dom';import usersService from '../services/users'
+export default function Users(){const[users,setUsers]=useState([]);useEffect(()=>{usersService.getAll().then(setUsers)},[]);return <><h2>Users</h2><table><thead><tr><th>name</th><th>blogs created</th></tr></thead><tbody>{users.map(u=><tr key={u.id}><td><Link to={`/users/${u.id}`}>{u.name||u.username}</Link></td><td>{u.blogs?.length||u.notes?.length||0}</td></tr>)}</tbody></table></>}

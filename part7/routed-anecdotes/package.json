@@ -1,0 +1,1 @@
+{"name":"part7-routed-anecdotes","private":true,"version":"1.0.0","type":"module","scripts":{"dev":"vite","server":"json-server --port 3001 db.json","build":"vite build","lint":"eslint ."},"dependencies":{"react":"latest","react-dom":"latest","react-router-dom":"latest"},"devDependencies":{"@vitejs/plugin-react":"latest","eslint":"latest","vite":"latest","json-server":"latest"}}

@@ -1,0 +1,2 @@
+import { Link,useParams } from 'react-router-dom';import{useEffect,useState}from'react';import usersService from'../services/users';import Blog from './Blog'
+export default function UserView(){const{id}=useParams();const[user,setUser]=useState(null);useEffect(()=>{usersService.getAll().then(xs=>setUser(xs.find(x=>x.id===id)))},[id]);if(!user)return <p>loading...</p>;return <><h2>{user.name||user.username}</h2>{(user.blogs||user.notes||[]).map(b=><Blog key={b.id} blog={b}/>) }<Link to="/users">back to users</Link></>}

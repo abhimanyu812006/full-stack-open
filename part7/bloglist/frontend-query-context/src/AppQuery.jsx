@@ -1,0 +1,2 @@
+import { useBlogQuery } from './hooks/useBlogQuery';import{useBlogQueryContext}from'./state/BlogQueryContext'
+export default function AppQuery(){const{data:blogs,isPending,isError}=useBlogQuery();const{state}=useBlogQueryContext();if(isPending)return <p>loading...</p>;if(isError)return <p>Unable to load blogs</p>;return <main><h1>Bloglist — React Query and Context</h1>{blogs.map(b=><article key={b.id}><h2>{b.title}</h2><p>{b.author} — likes {b.likes}</p></article>)}<small>{state.user?'logged in':'local demo'}</small></main>}
