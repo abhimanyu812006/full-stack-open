@@ -1,0 +1,26 @@
+{
+  "name": "full-stack-open-part3-phonebook-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "mongo": "node mongo.js"
+  },
+  "dependencies": {
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "mongoose": "latest",
+    "morgan": "latest"
+  },
+  "devDependencies": {
+    "eslint": "latest",
+    "nodemon": "latest",
+    "supertest": "latest",
+    "vitest": "latest"
+  }
+}
