@@ -1,0 +1,25 @@
+{
+  "name": "full-stack-open-part4-bloglist",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "NODE_ENV=test node --test --test-concurrency=1",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "bcryptjs": "latest",
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "jsonwebtoken": "latest",
+    "mongoose": "latest",
+    "morgan": "latest"
+  },
+  "devDependencies": {
+    "eslint": "latest",
+    "supertest": "latest"
+  }
+}
