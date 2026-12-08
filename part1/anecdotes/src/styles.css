@@ -1,0 +1,51 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #17202a;
+  background: #f5f7fb;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 760px;
+  margin: 4rem auto;
+  padding: 2rem;
+  background: white;
+  border: 1px solid #dfe5ef;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgb(23 32 42 / 8%);
+}
+
+h1,
+h2 {
+  margin-top: 0;
+}
+
+h2 {
+  margin-top: 2.5rem;
+}
+
+.anecdote {
+  min-height: 3.5rem;
+  max-width: 65ch;
+  line-height: 1.6;
+}
+
+.actions {
+  display: flex;
+  gap: 0.6rem;
+}
+
+button {
+  padding: 0.55rem 0.9rem;
+  border: 1px solid #b9c4d4;
+  border-radius: 8px;
+  background: #eef3fb;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #dce8fa;
+}
