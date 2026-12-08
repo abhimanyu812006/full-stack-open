@@ -1,0 +1,1 @@
+{"name":"part6-redux-legacy-anecdotes","private":true,"version":"1.0.0","type":"module","scripts":{"dev":"vite","build":"vite build","lint":"eslint ."},"dependencies":{"@reduxjs/toolkit":"latest","react":"latest","react-dom":"latest","react-redux":"latest"},"devDependencies":{"@vitejs/plugin-react":"latest","eslint":"latest","vite":"latest"}}

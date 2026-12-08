@@ -1,0 +1,3 @@
+import { useAnecdoteStore } from '../store'
+export const selectAnecdotes = (anecdotes, filter) => anecdotes.filter((a) => a.content.toLowerCase().includes(filter.toLowerCase())).toSorted((a,b) => b.votes-a.votes)
+export default function AnecdoteList() { const { anecdotes, filter } = useAnecdoteStore(); const { vote, remove } = useAnecdoteStore((s) => s.actions); const list = selectAnecdotes(anecdotes, filter); return <div>{list.map((a) => <article key={a.id}><p>{a.content}</p><p>has {a.votes} votes <button onClick={() => vote(a.id)}>vote</button> {a.votes === 0 && <button onClick={() => remove(a.id)}>delete</button>}</p></article>)}</div> }

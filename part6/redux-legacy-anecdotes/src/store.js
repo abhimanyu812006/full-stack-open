@@ -1,0 +1,2 @@
+import{configureStore,createSlice}from'@reduxjs/toolkit'
+const slice=createSlice({name:'anecdotes',initialState:[{id:1,content:'Redux is the legacy track',votes:0},{id:2,content:'Immutable updates are predictable',votes:0}],reducers:{vote:(s,a)=>{const x=s.find(n=>n.id===a.payload);if(x)x.votes++},add:(s,a)=>{s.push({id:Date.now(),content:a.payload,votes:0})}}});export const{vote,add}=slice.actions;export default configureStore({reducer:{anecdotes:slice.reducer}})
