@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Full-Stack-Open CSS Design System Showcase</title>
+    <link rel="stylesheet" href="01-foundation.css" />
+    <link rel="stylesheet" href="02-layout.css" />
+    <link rel="stylesheet" href="03-controls.css" />
+    <link rel="stylesheet" href="04-content.css" />
+    <link rel="stylesheet" href="05-feedback.css" />
+    <link rel="stylesheet" href="06-navigation.css" />
+    <link rel="stylesheet" href="07-overlays.css" />
+    <link rel="stylesheet" href="08-themes.css" />
+    <link rel="stylesheet" href="09-spacing.css" />
+    <link rel="stylesheet" href="10-sizing.css" />
+    <link rel="stylesheet" href="11-typography.css" />
+    <link rel="stylesheet" href="12-colors.css" />
+    <link rel="stylesheet" href="13-flex.css" />
+    <link rel="stylesheet" href="14-grid.css" />
+    <link rel="stylesheet" href="15-borders.css" />
+    <link rel="stylesheet" href="16-shadows.css" />
+    <link rel="stylesheet" href="17-states.css" />
+    <link rel="stylesheet" href="18-responsive.css" />
+    <link rel="stylesheet" href="19-motion-print.css" />
+    <link rel="stylesheet" href="20-components.css" />
+    <style>
+      .showcase-page{padding:2rem}.showcase-section{margin:2rem 0}.showcase-card{padding:1.5rem}.showcase-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}.showcase-actions{display:flex;gap:.75rem;flex-wrap:wrap}.showcase-note{padding:1rem;border-left:4px solid #2563eb;background:#eff6ff}
+    </style>
+  </head>
+  <body>
+    <main class="showcase-page layout-container">
+      <header class="showcase-section">
+        <p class="type-caption">Full Stack Open local design-system playground</p>
+        <h1 class="type-display">CSS Component Showcase</h1>
+        <p class="type-body">Every stylesheet in this directory is loaded here so the patterns can be inspected in a browser.</p>
+      </header>
+      <section class="showcase-section showcase-grid">
+        <article class="card showcase-card"><h2 class="type-title">Buttons</h2><div class="showcase-actions"><button class="button button--primary">Primary action</button><button class="button button--outline">Secondary action</button><button class="button button--danger">Delete</button></div></article>
+        <article class="card showcase-card"><h2 class="type-title">Status</h2><div class="alert alert--success">Your changes were saved successfully.</div><p><span class="badge badge--primary">In progress</span> <span class="badge badge--success">Complete</span></p></article>
+        <article class="card showcase-card"><h2 class="type-title">Form controls</h2><div class="form"><label class="form__field"><span class="form__label">Project name</span><input class="input" value="Full Stack Open" /></label><label class="form__field"><span class="form__label">Description</span><textarea class="textarea">A reusable local design system</textarea></label></div></article>
+        <article class="card showcase-card"><h2 class="type-title">Progress</h2><p class="type-caption">Part 7 completion</p><div class="progress"><div class="progress__bar" style="width:78%"></div></div><p class="type-caption">78 percent</p></article>
+      </section>
+      <section class="showcase-section showcase-note"><strong>Responsive check:</strong> resize the browser window to inspect grid, typography and control behavior at mobile widths.</section>
+    </main>
+  </body>
+</html>
